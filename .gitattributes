@@ -1,0 +1,2 @@
+# Keep PDFs byte-for-byte (no line-ending changes, no text diffs)
+*.pdf binary
